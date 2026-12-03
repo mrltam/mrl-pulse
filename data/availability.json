@@ -77,7 +77,7 @@
     "immunology__fishf3": true,
     "serology__hepatitis_b_surface_antigen_hbs_ag": true,
     "molecular_diagnostic__listeria_monocytogenes_pcr": true,
-    "molecular_diagnostic__dengue_fever_pcr": true,
+    "molecular_diagnostic__dengue_fever_pcr": false,
     "clinical_chemistry__growth_hormone": true,
     "immunology__artemisia_vulgaris_w6": true,
     "immunology__candida_albicans_m5": true,
@@ -421,6 +421,6 @@
     "immunology__panel_house_dust_allergens_panel": true
   },
   "maintenance_mode": false,
-  "last_updated": "2026-11-18T09:36:18Z",
+  "last_updated": "2026-12-03T07:04:03Z",
   "updated_by": "QC"
 }
